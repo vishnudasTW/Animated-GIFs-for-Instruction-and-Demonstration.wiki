@@ -1,5 +1,3 @@
-# Add columns to a Word document
-
 You can format your document in a newspaper-style column layout by adding columns. 
 
 1. To apply columns to only part of your document, with your cursor, select the text that you want to format.
