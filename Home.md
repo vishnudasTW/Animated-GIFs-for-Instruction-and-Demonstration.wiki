@@ -1,3 +1,5 @@
+# Animated GIFs for Instruction and Demonstration
+
 Animated GIFs are a great alternative to short videos or sets of screenshots. They can be used to display short moving images that can be looped to play repeatedly. The example GIF below takes the place of a series of screenshots demonstrating how to access a menu in Canvas.
 
 ## The advantages of using GIFs
