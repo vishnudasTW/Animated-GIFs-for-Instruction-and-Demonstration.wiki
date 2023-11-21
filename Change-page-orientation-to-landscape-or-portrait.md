@@ -1,4 +1,4 @@
-# Change page orientation to landscape or portrait
+
 
 1. To change the orientation of the whole document, select **Layout** > **Orientation**.
 
